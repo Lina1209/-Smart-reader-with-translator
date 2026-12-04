@@ -1,0 +1,12 @@
+node_modules
+.output
+.vercel
+dist
+.nitro
+.data
+*.log
+.env
+.env.*
+
+.project_id
+.node_modules.lock
